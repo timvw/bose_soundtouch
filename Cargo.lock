@@ -199,7 +199,7 @@ dependencies = [
  "num-traits",
  "pastey",
  "rayon",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "v_frame",
  "y4m",
 ]
@@ -338,7 +338,7 @@ dependencies = [
  "reqwest",
  "rusttype",
  "serde",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tokio",
  "tokio-test",
  "tokio-tungstenite",
@@ -1630,7 +1630,7 @@ checksum = "8fe90c1150662e858c7d5f945089b7517b0a80d8bf7ba4b1b5ffc984e7230a5b"
 dependencies = [
  "hashbrown 0.16.0",
  "portable-atomic",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2363,7 +2363,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "web-time",
@@ -2385,7 +2385,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "tinyvec",
  "tracing",
  "web-time",
@@ -2529,7 +2529,7 @@ dependencies = [
  "palette",
  "serde",
  "strum",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "unicode-segmentation",
  "unicode-truncate",
  "unicode-width",
@@ -2628,7 +2628,7 @@ dependencies = [
  "rand 0.9.2",
  "rand_chacha",
  "simd_helpers",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "v_frame",
  "wasm-bindgen",
 ]
@@ -3360,11 +3360,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57fbff919f794f6ba95147b59dae8081ef492bc1074df2c8b37ce353e448a76c"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.31",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -3380,9 +3380,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.31"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "297f3dfdf5dc109245ee931890ac18b1c6f7402c64f9d30f011c9130f85afe1e"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3619,7 +3619,7 @@ checksum = "050686193eb999b4bb3bc2acfa891a13da00f79734704c4b8b4ef1a10b368a3c"
 dependencies = [
  "crossbeam-channel",
  "symlink",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "time",
  "tracing-subscriber",
 ]
@@ -3715,7 +3715,7 @@ dependencies = [
  "log",
  "rand 0.10.2",
  "sha1",
- "thiserror 2.0.31",
+ "thiserror 2.0.32",
  "url",
 ]
 
