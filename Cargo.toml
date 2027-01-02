@@ -35,7 +35,7 @@ pretty_assertions = "1.4"
 anyhow = "1.0"
 ratatui = "0.30.0"
 crossterm = "0.29.0"
-viuer = "0.11"
+viuer = "0.15"
 image = { version = "0.25", features = ["jpeg", "png"] }
 imageproc = "0.27"
 rusttype = "0.9"
